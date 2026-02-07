@@ -191,3 +191,7 @@ container {
     align-items: center;
 
 }
+
+#error-message{
+    color: red; display: none;
+}
